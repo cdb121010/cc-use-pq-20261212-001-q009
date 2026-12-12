@@ -1,0 +1,254 @@
+{
+  "reference": {
+    "study": "strip-04",
+    "site": "west",
+    "role": "reference",
+    "run": "reference",
+    "pitchUm": 100,
+    "floor": 20,
+    "rows": [
+      {
+        "key": "north",
+        "pixels": [
+          0,
+          20,
+          30,
+          100,
+          30,
+          20,
+          10,
+          0
+        ]
+      },
+      {
+        "key": "south",
+        "pixels": [
+          20,
+          20,
+          90,
+          10,
+          255,
+          0,
+          21,
+          0
+        ]
+      }
+    ]
+  },
+  "clear": {
+    "study": "strip-04",
+    "site": "east",
+    "role": "trial",
+    "run": "clear",
+    "pitchUm": 100,
+    "floor": 20,
+    "rows": [
+      {
+        "key": "north",
+        "pixels": [
+          0,
+          20,
+          30,
+          100,
+          30,
+          20,
+          10,
+          0
+        ]
+      },
+      {
+        "key": "south",
+        "pixels": [
+          20,
+          20,
+          90,
+          10,
+          255,
+          0,
+          21,
+          0
+        ]
+      }
+    ]
+  },
+  "shift": {
+    "study": "strip-04",
+    "site": "east",
+    "role": "trial",
+    "run": "shift",
+    "pitchUm": 100,
+    "floor": 20,
+    "rows": [
+      {
+        "key": "north",
+        "pixels": [
+          0,
+          20,
+          10,
+          20,
+          30,
+          100,
+          30,
+          0
+        ]
+      },
+      {
+        "key": "south",
+        "pixels": [
+          20,
+          20,
+          90,
+          10,
+          255,
+          0,
+          21,
+          0
+        ]
+      }
+    ]
+  },
+  "mask": {
+    "study": "strip-04",
+    "site": "east",
+    "role": "trial",
+    "run": "mask",
+    "pitchUm": 100,
+    "floor": 20,
+    "rows": [
+      {
+        "key": "north",
+        "pixels": [
+          0,
+          20,
+          255,
+          100,
+          255,
+          20,
+          10,
+          0
+        ]
+      },
+      {
+        "key": "south",
+        "pixels": [
+          20,
+          20,
+          90,
+          10,
+          255,
+          0,
+          21,
+          0
+        ]
+      }
+    ]
+  },
+  "lost": {
+    "study": "strip-04",
+    "site": "east",
+    "role": "trial",
+    "run": "lost",
+    "pitchUm": 100,
+    "floor": 20,
+    "rows": [
+      {
+        "key": "north",
+        "pixels": [
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": "south",
+        "pixels": [
+          20,
+          20,
+          90,
+          10,
+          255,
+          0,
+          21,
+          0
+        ]
+      }
+    ]
+  },
+  "noise": {
+    "study": "strip-04",
+    "site": "east",
+    "role": "trial",
+    "run": "noise",
+    "pitchUm": 100,
+    "floor": 20,
+    "rows": [
+      {
+        "key": "north",
+        "pixels": [
+          7,
+          20,
+          30,
+          100,
+          30,
+          20,
+          10,
+          0
+        ]
+      },
+      {
+        "key": "south",
+        "pixels": [
+          20,
+          20,
+          90,
+          10,
+          255,
+          0,
+          21,
+          0
+        ]
+      }
+    ]
+  },
+  "double": {
+    "study": "strip-04",
+    "site": "east",
+    "role": "trial",
+    "run": "double",
+    "pitchUm": 100,
+    "floor": 20,
+    "rows": [
+      {
+        "key": "north",
+        "pixels": [
+          0,
+          90,
+          0,
+          0,
+          0,
+          90,
+          0,
+          0
+        ]
+      },
+      {
+        "key": "south",
+        "pixels": [
+          20,
+          20,
+          90,
+          10,
+          255,
+          0,
+          21,
+          0
+        ]
+      }
+    ]
+  }
+}
